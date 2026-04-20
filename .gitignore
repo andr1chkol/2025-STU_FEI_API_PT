@@ -1,0 +1,52 @@
+# Build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled binaries and objects
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+a.out
+zadanie01
+zadanie02
+zadanie03
+zadanie04
+zadanie05
+zadanie06
+zadanie07
+zadanie08
+zadanie09
+zadanie10
+
+# Local scratch files
+exam.cpp
+
+# Local media and attachments
+*.mp4
+*.url
+*.png
+*.svg
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
